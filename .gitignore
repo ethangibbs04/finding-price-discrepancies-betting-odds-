@@ -1,0 +1,4 @@
+.env
+Odds.json
+__pycache__/
+.DS_Store
